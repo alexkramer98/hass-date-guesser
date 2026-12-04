@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 
 import pytest
 
-from custom_components.date_guesser.guesser import guess
+from guesser import guess
 
 # Saturday 1 January 2000, 15:36:22.611
 START = datetime(2000, 1, 1, 15, 36, 22, 611000)
