@@ -34,8 +34,17 @@ Durations in hours and minutes count real time, so they stay right across a dayl
 
 ## Install
 
-Copy `custom_components/date_guesser` to Home Assistant, restart, and add **Date Guesser** under
-Settings → Devices & services. For this setup, `./deploy.sh` does the copy and restart.
+In Home Assistant: Settings → Marketplace → ⋮ → Custom repositories, add
+`https://github.com/alexkramer98/hass-date-guesser` as an Integration, install **Date Guesser**, restart,
+and add it under Settings → Devices & services.
+
+## Release
+
+Bump `version` in `manifest.json`, then tag and publish a release; Marketplace offers it as an update.
+
+```sh
+git tag v1.0.1 && git push --tags && gh release create v1.0.1 --generate-notes
+```
 
 ## Develop
 
