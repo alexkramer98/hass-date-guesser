@@ -1,0 +1,12 @@
+{
+  "domain": "date_guesser",
+  "name": "Date Guesser",
+  "codeowners": ["@alexkramer98"],
+  "config_flow": true,
+  "documentation": "https://github.com/alexkramer98/hass-date-guesser",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

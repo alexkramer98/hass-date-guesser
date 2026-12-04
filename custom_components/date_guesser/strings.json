@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Adds the action date_guesser.guess, which turns spoken Dutch into a date and time."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Date Guesser is already set up."
+    }
+  },
+  "services": {
+    "guess": {
+      "name": "Guess date",
+      "description": "Turns spoken Dutch such as \"morgen om half 4\" or \"over 2 weken op dinsdag\" into a date and time.",
+      "fields": {
+        "text": {
+          "name": "Text",
+          "description": "When, as said, e.g. \"vrijdag om 3 uur\"."
+        }
+      }
+    }
+  }
+}

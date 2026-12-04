@@ -1,0 +1,7 @@
+guess:
+  fields:
+    text:
+      required: true
+      example: "morgen om half 4"
+      selector:
+        text:
